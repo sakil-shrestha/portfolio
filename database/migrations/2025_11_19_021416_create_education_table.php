@@ -15,8 +15,8 @@ return new class extends Migration
             $table->id();
             $table->string('degree');
             $table->string('institution');
-            $table->year('start_year');
-            $table->year('end_year');
+            $table->date('start_year');
+            $table->date('end_year');
             $table->text('description')->nullable();
             $table->timestamps();
         });

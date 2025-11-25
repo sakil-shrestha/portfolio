@@ -129,7 +129,9 @@
 
             <!-- RIGHT: Contact Form -->
             <div class="animate-scale-in">
-                <form id="contactForm" class="glass-effect border-gradient rounded-xl shadow-premium p-6 md:p-8 space-y-6">
+                <form action="{{route('contact.store')}}" method="post" id="contactForm" class="glass-effect border-gradient rounded-xl shadow-premium p-6 md:p-8 space-y-6">
+                    @csrf
+
                     <div class="grid md:grid-cols-2 gap-6">
                         <!-- Name -->
                         <div>
@@ -213,7 +215,7 @@
     </div>
 </section>
 
-<script>
+{{-- <script>
 /* Contact Form Submission (Frontend Only) */
 document.getElementById('contactForm')?.addEventListener('submit', function(e) {
     e.preventDefault();
@@ -247,4 +249,4 @@ document.getElementById('contactForm')?.addEventListener('submit', function(e) {
         }, 5000);
     }, 1500);
 });
-</script>
+</script> --}}

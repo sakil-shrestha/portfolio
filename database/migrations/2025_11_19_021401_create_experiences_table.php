@@ -15,8 +15,8 @@ return new class extends Migration
             $table->id();
             $table->string('title');
             $table->string('company');
-            $table->year('start_year');
-            $table->year('end_year')->nullable(); // null = present
+            $table->date('start_year');
+            $table->date('end_year')->nullable(); // null = present
             $table->text('description')->nullable();
             $table->timestamps();
         });
